@@ -1,0 +1,6 @@
+{
+  "name": "ComposeCalc",
+  "description": "Material 3 Android Calculator in Kotlin & Jetpack Compose with interactive live preview and full Gradle project explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
